@@ -1,0 +1,26 @@
+# Dependencies (never commit node_modules)
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+
+# Database files (if using any local database dumps or locks)
+*.sqlite
+*.db
+
+# OS system files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+
+# Editor / IDE configuration folders
+.vscode/
+.idea/
